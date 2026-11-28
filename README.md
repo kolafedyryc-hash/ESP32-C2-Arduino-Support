@@ -32,7 +32,9 @@ Confirmed on the target board: compilation, upload, UART output, Wi-Fi scanning 
 
 ## Download status
 
-The development build and Windows installer exist locally. No compiled SDK or installer is published here yet. Redistribution of binary components and third-party license notices must be reviewed, and machine-specific build paths must be removed. This repository currently provides documentation and a basic hardware check only.
+**[Windows installer downloads — Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases)**
+
+The v1.0.3 installer-only pre-release requires a locally built SDK; it is not a standalone board support package. See [IOT_BUILD.md](IOT_BUILD.md) for build and installation instructions. Compiled SDK binaries remain unpublished pending redistribution review.
 
 Upstream projects:
 - [Arduino-ESP32](https://github.com/espressif/arduino-esp32)
@@ -45,8 +47,8 @@ Upstream and third-party components retain their respective licenses. No new lic
 
 Неофициальная поддержка ESP32-C2 (ESP8684H) для Arduino-ESP32 3.3.12. Проверена плата с кварцем 26 МГц, Flash 4 МБ и ревизией 1.0. Работают компиляция, загрузка, UART, сканирование Wi-Fi и BLE.
 
-Пока опубликованы документация и тестовый пример. Готовый SDK и установщик не размещены до проверки условий распространения и очистки локальных путей. Подробности сборки и подключения к Arduino IDE: [BUILD.md](BUILD.md).
+Установщик без бинарных библиотек: [раздел Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases). Для установки нужен самостоятельно собранный SDK. Готовые бинарные библиотеки пока не распространяются. Подробности сборки и подключения к Arduino IDE: [BUILD.md](BUILD.md).
 
 ## IoT Edition v1.0.3
 
-The cleaned Helix-free SDK passed compilation and upload on the owner's ESP8684H board. See [IoT build and installer-only instructions](IOT_BUILD.md) and [release audit](IOT_RELEASE_AUDIT.md). A public installer-only asset is planned; it requires a locally built SDK. Compiled SDK binaries remain unpublished.
+The cleaned Helix-free SDK passed compilation and upload on the owner's ESP8684H board. See [IoT build and installer-only instructions](IOT_BUILD.md) and [release audit](IOT_RELEASE_AUDIT.md). See [Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases) for the installer-only pre-release; it requires a locally built SDK. Compiled SDK binaries remain unpublished.
