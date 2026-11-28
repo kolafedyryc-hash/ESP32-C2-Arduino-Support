@@ -20,3 +20,7 @@ The tested SDK was rebuilt without Helix MP3. Its dependency lock now lists five
 Remaining: verify the ESP32-C2 Bluetooth controller terms at the pinned revision, all embedded source notices (e.g. FatFS and allocator), the origin/terms of nano.specs and any LGPL corresponding-source obligations for modified Arduino manifests and distributed objects. Preserve relevant notices and provide exact source and build changes where required. A blanket license claim is not justified by the collected files alone.
 
 The public repository continues to contain documentation and examples only. No binary release has been published. This is an engineering review, not a legal opinion.
+
+## Hardware validation update — 29 November 2026
+
+The board owner reports that the v1.0.3 CLEAN TEST installation, compilation and firmware upload succeeded after rollback of the previous installer state. This confirms the cleaned SDK can build and flash the JKBMS Classic application on the tested ESP8684H rev 1.0 configuration. Separate BLE/coexistence tests and detailed runtime logs for this candidate are not recorded. Redistribution review remains open; no binary release has been published.
