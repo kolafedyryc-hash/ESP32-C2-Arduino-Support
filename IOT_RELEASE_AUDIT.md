@@ -24,3 +24,7 @@ The public repository continues to contain documentation and examples only. No b
 ## Hardware validation update — 29 November 2026
 
 The board owner reports that the v1.0.3 CLEAN TEST installation, compilation and firmware upload succeeded after rollback of the previous installer state. This confirms the cleaned SDK can build and flash the JKBMS Classic application on the tested ESP8684H rev 1.0 configuration. Separate BLE/coexistence tests and detailed runtime logs for this candidate are not recorded. Redistribution review remains open; no binary release has been published.
+
+## v1.0.4 validation — 29 November 2026
+
+The owner confirmed that all 12 nano.specs copies in the pinned Windows GCC toolchain match the Linux originals (SHA-256 b1ec6f1f380107757d4a292b4f56950b9536da2301512ad02cae15edd48e3f4c). Replacing `!pg:-lc_nano}` with `!pg:-lc_nano -lnosys -lc_nano}` reproduces the original build-generated file byte-for-byte (SHA-256 8d0bed8afdee8b94b61efbe53dc4da8ab34bcbe78986652b7c311ea2528d04c8). The v1.0.4 private installer regenerates this file locally instead of bundling it. Windows verification passed, compilation and upload succeeded (891,008 bytes, esptool hash verified), and the owner confirmed the web panel operates. These tests do not independently validate BLE coexistence or a fresh Windows installation. The remaining binary distribution questions concern the exact Bluetooth controller license and complete corresponding source/notice obligations. The full SDK remains unpublished.
