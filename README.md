@@ -46,3 +46,7 @@ Upstream and third-party components retain their respective licenses. No new lic
 Неофициальная поддержка ESP32-C2 (ESP8684H) для Arduino-ESP32 3.3.12. Проверена плата с кварцем 26 МГц, Flash 4 МБ и ревизией 1.0. Работают компиляция, загрузка, UART, сканирование Wi-Fi и BLE.
 
 Пока опубликованы документация и тестовый пример. Готовый SDK и установщик не размещены до проверки условий распространения и очистки локальных путей. Подробности сборки и подключения к Arduino IDE: [BUILD.md](BUILD.md).
+
+## IoT Edition v1.0.3
+
+The cleaned Helix-free SDK passed compilation and upload on the owner's ESP8684H board. See [IoT build and installer-only instructions](IOT_BUILD.md) and [release audit](IOT_RELEASE_AUDIT.md). A public installer-only asset is planned; it requires a locally built SDK. Compiled SDK binaries remain unpublished.
