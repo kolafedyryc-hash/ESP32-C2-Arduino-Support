@@ -1,0 +1,48 @@
+# ESP32-C2 Arduino Support (26 MHz)
+
+Unofficial community build notes for ESP32-C2 / ESP8684H with a 26 MHz crystal. This project is not affiliated with or endorsed by Espressif.
+
+Espressif supports ESP32-C2 through Arduino as an ESP-IDF component or by rebuilding static libraries; the regular board-manager installation does not include this custom SDK. See [official library builder documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/lib_builder.html).
+
+## Tested configuration
+
+| Item | Configuration |
+| --- | --- |
+| Chip | ESP8684H, revision 1.0 |
+| Arduino-ESP32 core | 3.3.12 |
+| ESP-IDF | 5.5.5 |
+| Compiler | GCC 14.2.0 |
+| Crystal | 26 MHz |
+| CPU | 120 MHz |
+| Embedded flash | 4 MB |
+| Bootloader | QIO 60 MHz |
+| BLE stack | NimBLE |
+| Host | Windows 10 LTSC 2019 (1809) |
+| Build host | Linux AArch64 |
+
+Confirmed on the target board: compilation, upload, UART output, Wi-Fi scanning and BLE scanning. Compatibility with other chip revisions, 40 MHz boards and other core versions is not established. The installer has not been independently tested on a clean Windows installation.
+
+## Getting started
+
+1. Install **esp32 by Espressif Systems 3.3.12** using Arduino IDE's Boards Manager.
+2. Build the matching static SDK using the upstream library builder and the configuration described in [BUILD.md](BUILD.md).
+3. Follow the Windows integration instructions in that document. Back up the original board configuration and flash before making changes.
+4. Select ESP32C2 Dev Module, 4 MB flash, QIO, 60 MHz, Default 4MB partition and 115200 upload speed.
+5. Open [examples/HardwareCheck/HardwareCheck.ino](examples/HardwareCheck/HardwareCheck.ino), upload and open Serial Monitor at 115200 baud.
+
+## Download status
+
+The development build and Windows installer exist locally. No compiled SDK or installer is published here yet. Redistribution of binary components and third-party license notices must be reviewed, and machine-specific build paths must be removed. This repository currently provides documentation and a basic hardware check only.
+
+Upstream projects:
+- [Arduino-ESP32](https://github.com/espressif/arduino-esp32)
+- [ESP-IDF](https://github.com/espressif/esp-idf)
+- [ESP32 Arduino Library Builder](https://github.com/espressif/esp32-arduino-lib-builder)
+
+Upstream and third-party components retain their respective licenses. No new license is asserted over those components.
+
+## Русский
+
+Неофициальная поддержка ESP32-C2 (ESP8684H) для Arduino-ESP32 3.3.12. Проверена плата с кварцем 26 МГц, Flash 4 МБ и ревизией 1.0. Работают компиляция, загрузка, UART, сканирование Wi-Fi и BLE.
+
+Пока опубликованы документация и тестовый пример. Готовый SDK и установщик не размещены до проверки условий распространения и очистки локальных путей. Подробности сборки и подключения к Arduino IDE: [BUILD.md](BUILD.md).
