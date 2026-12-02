@@ -1,5 +1,7 @@
 # IoT SDK release audit
 
+Historical audit of v1.0.3 and v1.0.4. On 2 December 2026, [v1.0.5 Rev5](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5) was published in the separate IoT Edition repository. Statements below about unpublished binaries describe the earlier versions at the time of review. Publication does not establish legal clearance.
+
 The tested SDK was rebuilt without Helix MP3. Its dependency lock now lists five managed components plus ESP-IDF 5.5.5. The original v1.0.2 test archive remains unchanged.
 
 ## Candidate v1.0.3 (private hardware test)
