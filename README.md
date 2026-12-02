@@ -22,7 +22,9 @@ Espressif supports ESP32-C2 through Arduino as an ESP-IDF component or by rebuil
 
 Confirmed on the target board: compilation, upload, UART output, Wi-Fi scanning and BLE scanning. Compatibility with other chip revisions, 40 MHz boards and other core versions is not established. The installer has not been independently tested on a clean Windows installation.
 
-## Getting started
+## Getting started (manual build option)
+
+For the ready-built Rev5 SDK and Windows installer, see the [current release](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5).
 
 1. Install **esp32 by Espressif Systems 3.3.12** using Arduino IDE's Boards Manager.
 2. Build the matching static SDK using the upstream library builder and the configuration described in [BUILD.md](BUILD.md).
@@ -32,9 +34,9 @@ Confirmed on the target board: compilation, upload, UART output, Wi-Fi scanning 
 
 ## Download status
 
-**[Windows installer downloads — Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases)**
+**[Current Rev5 SDK and Windows installer](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5)**
 
-The v1.0.3 installer-only pre-release requires a locally built SDK; it is not a standalone board support package. See [IOT_BUILD.md](IOT_BUILD.md) for build and installation instructions. Compiled SDK binaries remain unpublished pending redistribution review.
+The v1.0.3 installer-only pre-release requires a locally built SDK; it is not a standalone board support package. See [IOT_BUILD.md](IOT_BUILD.md) for build and installation instructions. The newer Rev5 binary SDK is published in the separate IoT Edition repository; licensing review remains incomplete.
 
 Upstream projects:
 - [Arduino-ESP32](https://github.com/espressif/arduino-esp32)
@@ -49,6 +51,6 @@ Upstream and third-party components retain their respective licenses. No new lic
 
 **Готовый ESP32-C2 Arduino IoT Edition v1.0.5 Rev5:** [скачать релиз с SDK и установщиком](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5). Архив `rev5-final.zip` содержит подготовленный SDK с бинарными библиотеками и установщик для Windows 10; самостоятельно собирать SDK для этого выпуска не требуется. Проверенная конфигурация: ESP32-C2 / ESP8684H rev. 1.0, кварц 26 МГц, Arduino-ESP32 3.3.12, NimBLE. Инструкции по самостоятельной сборке предыдущего варианта остаются в [BUILD.md](BUILD.md).
 
-## IoT Edition v1.0.3
+## Historical IoT Edition v1.0.3
 
-The cleaned Helix-free SDK passed compilation and upload on the owner's ESP8684H board. See [IoT build and installer-only instructions](IOT_BUILD.md) and [release audit](IOT_RELEASE_AUDIT.md). See [Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases) for the installer-only pre-release; it requires a locally built SDK. Compiled SDK binaries remain unpublished.
+The cleaned Helix-free SDK passed compilation and upload on the owner's ESP8684H board. See [IoT build and installer-only instructions](IOT_BUILD.md) and [release audit](IOT_RELEASE_AUDIT.md). See [Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases) for the installer-only pre-release; it requires a locally built SDK. For the newer binary SDK, see [Rev5](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5).
