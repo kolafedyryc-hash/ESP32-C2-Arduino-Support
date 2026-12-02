@@ -1,5 +1,7 @@
 # ESP32-C2 IoT Edition v1.0.3
 
+Historical build instructions for v1.0.3. For the newer ready-built SDK and installer, see [v1.0.5 Rev5](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5). The instructions below apply to v1.0.3, not Rev5.
+
 This source/build recipe targets ESP8684H rev 1.0, 26 MHz crystal, 4 MB flash, Arduino-ESP32 3.3.12 and ESP-IDF 5.5.5. See [BUILD.md](BUILD.md) for the pinned checkout and configuration. The owner successfully compiled and uploaded JKBMS Classic using the private cleaned v1.0.3 SDK. The installer is not a self-contained SDK.
 
 ## Build your own SDK
