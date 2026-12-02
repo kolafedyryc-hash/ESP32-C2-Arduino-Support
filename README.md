@@ -47,7 +47,7 @@ Upstream and third-party components retain their respective licenses. No new lic
 
 Неофициальная поддержка ESP32-C2 (ESP8684H) для Arduino-ESP32 3.3.12. Проверена плата с кварцем 26 МГц, Flash 4 МБ и ревизией 1.0. Работают компиляция, загрузка, UART, сканирование Wi-Fi и BLE.
 
-Установщик без бинарных библиотек: [раздел Releases](https://github.com/kolafedyryc-hash/ESP32-C2-Arduino-Support/releases). Для установки нужен самостоятельно собранный SDK. Готовые бинарные библиотеки пока не распространяются. Подробности сборки и подключения к Arduino IDE: [BUILD.md](BUILD.md).
+**Готовый ESP32-C2 Arduino IoT Edition v1.0.5 Rev5:** [скачать релиз с SDK и установщиком](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5). Архив `rev5-final.zip` содержит подготовленный SDK с бинарными библиотеками и установщик для Windows 10; самостоятельно собирать SDK для этого выпуска не требуется. Проверенная конфигурация: ESP32-C2 / ESP8684H rev. 1.0, кварц 26 МГц, Arduino-ESP32 3.3.12, NimBLE. Инструкции по самостоятельной сборке предыдущего варианта остаются в [BUILD.md](BUILD.md).
 
 ## IoT Edition v1.0.3
 
